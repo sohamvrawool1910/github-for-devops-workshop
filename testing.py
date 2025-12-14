@@ -1,1 +1,0 @@
-print("Hello Dosto,Ky haal chal, kasie ho sabh")
